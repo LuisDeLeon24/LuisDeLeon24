@@ -227,22 +227,22 @@
 <circle cx="837.3" cy="44.6" r="1.45" fill="#F5F1E9" opacity="0.77"><animate attributeName="opacity" values="0.77;0.17;0.77" dur="8.4s" begin="0.2s" repeatCount="indefinite"/></circle>
 </g>
 <g><path d="M 96 78 L 148 46 L 196 92 L 258 58 L 292 118 L 236 156 L 168 138 L 118 112" fill="none" stroke="#F5F1E9" stroke-width="0.7" stroke-linejoin="round" opacity="0.32"></path><path d="M 96 78 L 148 46 L 196 92 L 258 58 L 292 118 L 236 156 L 168 138 L 118 112" fill="none" stroke="#F5F1E9" stroke-width="0.7" stroke-linejoin="round" stroke-dasharray="470" stroke-dashoffset="470" opacity="0.75"><animate attributeName="stroke-dashoffset" values="470;0;0;470" keyTimes="0;0.42;0.78;1" dur="9s" begin="0.2s" repeatCount="indefinite"/></path>
-<circle cx="96" cy="78" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="148" cy="46" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="196" cy="92" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="258" cy="58" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="292" cy="118" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="236" cy="156" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="168" cy="138" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="118" cy="112" r="1.7" fill="#F5F1E9" opacity="0.95"</circle></g>
+<circle cx="96" cy="78" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="148" cy="46" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="196" cy="92" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="258" cy="58" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="292" cy="118" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="236" cy="156" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="168" cy="138" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="118" cy="112" r="1.7" fill="#F5F1E9" opacity="0.95"/></g>
 <g><path d="M 1040 470 L 1088 438 L 1136 486 L 1180 452 L 1164 512 L 1104 528 L 1056 500" fill="none" stroke="#F5F1E9" stroke-width="0.7" stroke-linejoin="round" opacity="0.32"></path><path d="M 1040 470 L 1088 438 L 1136 486 L 1180 452 L 1164 512 L 1104 528 L 1056 500" fill="none" stroke="#F5F1E9" stroke-width="0.7" stroke-linejoin="round" stroke-dasharray="369" stroke-dashoffset="369" opacity="0.75"><animate attributeName="stroke-dashoffset" values="369;0;0;369" keyTimes="0;0.42;0.78;1" dur="9s" begin="1.4s" repeatCount="indefinite"/></path>
-<circle cx="1040" cy="470" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1088" cy="438" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1136" cy="486" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1180" cy="452" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1164" cy="512" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1104" cy="528" r="1.7" fill="#F5F1E9" opacity="0.95"</circle>
-<circle cx="1056" cy="500" r="1.7" fill="#F5F1E9" opacity="0.95"</circle></g>
+<circle cx="1040" cy="470" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1088" cy="438" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1136" cy="486" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1180" cy="452" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1164" cy="512" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1104" cy="528" r="1.7" fill="#F5F1E9" opacity="0.95"/>
+<circle cx="1056" cy="500" r="1.7" fill="#F5F1E9" opacity="0.95"/></g>
 <g fill="none" transform="translate(640 308)">
   <ellipse rx="560" ry="168" stroke="url(#ring)" stroke-width="1.15" opacity="0.9" transform="rotate(-12)"/>
   <ellipse rx="430" ry="128" stroke="#A33A42" stroke-width="0.7" opacity="0.45" transform="rotate(22)"/>
