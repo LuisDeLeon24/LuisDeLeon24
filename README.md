@@ -72,16 +72,16 @@ An AR sky. Camera, sensors, GPS, a star catalog, and the ISS.
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=LuisDeLeon24&hide_border=false&background=F5F1E9&border=781E24&stroke=781E24&ring=781E24&fire=781E24&currStreakNum=000000&sideNums=000000&currStreakLabel=781E24&sideLabels=781E24&dates=5C4038&border_radius=8">
-  <img src="https://streak-stats.demolab.com?user=LuisDeLeon24&hide_border=false&background=000000&border=781E24&stroke=781E24&ring=A33A42&fire=A33A42&currStreakNum=F5F1E9&sideNums=F5F1E9&currStreakLabel=F5F1E9&sideLabels=F5F1E9&dates=C4B8AE&border_radius=8" alt="Contribution streak" width="400">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img src="assets/streak-dark.svg" alt="565 contributions. Current streak 1. Longest streak 5." width="100%">
 </picture>
 
 </td>
 <td align="center" width="50%">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisDeLeon24&layout=compact&hide_border=false&bg_color=F5F1E9&title_color=781E24&text_color=000000&icon_color=781E24&border_color=781E24&langs_count=6&border_radius=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisDeLeon24&layout=compact&hide_border=false&bg_color=000000&title_color=F5F1E9&text_color=F5F1E9&icon_color=A33A42&border_color=781E24&langs_count=6&border_radius=8" alt="Most used languages" width="400">
+  <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg">
+  <img src="assets/langs-dark.svg" alt="Most used languages: C, JavaScript, TypeScript, Java, CSS, HTML" width="100%">
 </picture>
 
 </td>

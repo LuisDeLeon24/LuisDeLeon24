@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img">
+  <rect width="480" height="200" rx="8" fill="#F5F1E9" stroke="#781E24"/>
+  <g fill="#000000" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <circle cx="240" cy="78" r="34" fill="none" stroke="#781E24" stroke-width="4"/>
+    <text x="80" y="88" text-anchor="middle" font-size="36" font-weight="700">565</text>
+    <text x="80" y="122" text-anchor="middle" font-size="14" font-weight="500">Total</text>
+    <text x="80" y="146" text-anchor="middle" font-size="12" fill="#6B534C">since Apr 25, 2024</text>
+    <text x="240" y="88" text-anchor="middle" font-size="36" font-weight="700">1</text>
+    <text x="240" y="122" text-anchor="middle" font-size="14" font-weight="500">Current</text>
+    <text x="240" y="146" text-anchor="middle" font-size="12" fill="#6B534C">Nov 28</text>
+    <text x="400" y="88" text-anchor="middle" font-size="36" font-weight="700">5</text>
+    <text x="400" y="122" text-anchor="middle" font-size="14" font-weight="500">Longest</text>
+    <text x="400" y="146" text-anchor="middle" font-size="12" fill="#6B534C">Feb 22–26, 2025</text>
+  </g>
+</svg>
