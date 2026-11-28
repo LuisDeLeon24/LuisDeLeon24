@@ -1,0 +1,27 @@
+name: contribution-orbit
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the contribution comet
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: LuisDeLeon24
+          outputs: |
+            assets/orbit-dark.svg?color_snake=#F5F1E9&color_dots=#141414,#3A0E11,#781E24,#A33A42,#F5F1E9&color_background=#000000
+            assets/orbit-light.svg?color_snake=#781E24&color_dots=#E7E0D4,#E4C8C6,#C48986,#781E24,#3A0E11&color_background=#F5F1E9
+      - name: Commit the orbit
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Update the contribution orbit
+          file_pattern: assets/orbit-*.svg
