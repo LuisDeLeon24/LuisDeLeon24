@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 409" role="img" aria-labelledby="title desc">
+<title id="title">Luis De León</title>
+<desc id="desc">ASCII portrait and a short terminal card.</desc>
+<style>
+:root {--background: #000000; --border: #781E24; --portrait: #E4D4C8; --heading: #E7A3A8; --key: #E7A3A8; --value: #F5F1E9; --muted: #6A5E58;}
+text { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; }
+.portrait { font-size: 12px; font-weight: 700; fill: var(--portrait); }
+</style>
+<rect x="0.5" y="0.5" width="1179" height="408" rx="12" fill="var(--background)" stroke="var(--border)"/>
+<text class="portrait" xml:space="preserve"><tspan x="28" y="36.0">                   :=++****++=:.</tspan>
+<tspan x="28" y="51.5">               -=*%@@@@@@@@@@@@#=-:</tspan>
+<tspan x="28" y="67.0">            .-%@@@@@@@@@@@@@@@@@@@@*:</tspan>
+<tspan x="28" y="82.5">          :=%@@@@@@@@@@@%%@@%@@@@@@%+</tspan>
+<tspan x="28" y="98.0">         .*#@@@@@@@@@@@@%%%****+*#@@%-</tspan>
+<tspan x="28" y="113.5">         :@@@@@@@@@@@@#+==+++====-=*@=</tspan>
+<tspan x="28" y="129.0">         =@@@@@@@@@@%+-------=====++*..</tspan>
+<tspan x="28" y="144.5">        :@@@@@@@@@@@*--:::+#%@%##%@@%%@%*</tspan>
+<tspan x="28" y="160.0">        .%@@@@@@@@@#--===*@@@@@@@@@@@@@@#</tspan>
+<tspan x="28" y="175.5">         #@@@@@@@@@%%@@%#%@@@@@@@*+@@@@@=</tspan>
+<tspan x="28" y="191.0">         *@@%****%@@%+=-==#@@@@@@- -%@#=</tspan>
+<tspan x="28" y="206.5">          =@@==+=:=#-.:::-=#@@@@*++=+*.</tspan>
+<tspan x="28" y="222.0">           .#=+*+-.:-----===*#*++*#*-:</tspan>
+<tspan x="28" y="237.5">             ==:::=-:----=--===+++*#*+</tspan>
+<tspan x="28" y="253.0">              :%#**=:::------=+*####*=</tspan>
+<tspan x="28" y="268.5">               -%@#---------==+++*##+-</tspan>
+<tspan x="28" y="284.0">                .*%=:-============+#+.</tspan>
+<tspan x="28" y="299.5">                   ::-=+**####*##%#+:</tspan>
+<tspan x="28" y="315.0">                   ::--===+*#@@@#+++.</tspan>
+<tspan x="28" y="330.5">                   *::-==-==+#@@#*#@@:</tspan>
+<tspan x="28" y="346.0">                   -#=-====+*%@%%%@@@+</tspan>
+<tspan x="28" y="361.5">                    -%*++++*#%@@@@@@@= .</tspan></text>
+<text x="430" y="64" fill="var(--heading)" font-weight="700" xml:space="preserve">luis@deleon:~</text>
+<text x="430" y="132" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">name:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . . . </tspan><tspan fill="var(--value)">Luis Eduardo De León</tspan></text>
+<text x="430" y="201" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">role:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . </tspan><tspan fill="var(--value)">Software Developer · Head of Builders @Open2</tspan></text>
+<text x="430" y="269" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">focus:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Applied AI &amp; AI security</tspan></text>
+<text x="430" y="338" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">motto:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Learn, Build, Repeat</tspan></text>
+</svg>
