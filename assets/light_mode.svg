@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 409" role="img" aria-labelledby="title desc">
 <title id="title">Luis De León</title>
 <desc id="desc">ASCII portrait and a short terminal card.</desc>
 <style>
@@ -6,7 +6,7 @@
 text { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; }
 .portrait { font-size: 12px; font-weight: 700; fill: var(--portrait); }
 </style>
-<rect x="0.5" y="0.5" width="1179" height="419" rx="12" fill="var(--background)" stroke="var(--border)"/>
+<rect x="0.5" y="0.5" width="1179" height="408" rx="12" fill="var(--background)" stroke="var(--border)"/>
 <text class="portrait" xml:space="preserve"><tspan x="28" y="36.0">                   :=++****++=:.</tspan>
 <tspan x="28" y="51.5">               -=*%@@@@@@@@@@@@#=-:</tspan>
 <tspan x="28" y="67.0">            .-%@@@@@@@@@@@@@@@@@@@@*:</tspan>
@@ -29,12 +29,9 @@ text { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation
 <tspan x="28" y="330.5">                   *::-==-==+#@@#*#@@:</tspan>
 <tspan x="28" y="346.0">                   -#=-====+*%@%%%@@@+</tspan>
 <tspan x="28" y="361.5">                    -%*++++*#%@@@@@@@= .</tspan></text>
-<text x="430" y="86" fill="var(--heading)" font-weight="700" xml:space="preserve">luis@deleon:~</text>
-<text x="430" y="124" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">name:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . . . </tspan><tspan fill="var(--value)">Luis Eduardo De León</tspan></text>
-<text x="430" y="158" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">role:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . </tspan><tspan fill="var(--value)">Software Developer · Head of Builders @Open2</tspan></text>
-<text x="430" y="192" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">studies:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . . . . </tspan><tspan fill="var(--value)">Sistemas @ USAC</tspan></text>
-<text x="430" y="226" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">focus:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Applied AI &amp; AI security</tspan></text>
-<text x="430" y="260" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">projects:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . </tspan><tspan fill="var(--value)">AstroTracker · Sextant</tspan></text>
-<text x="430" y="294" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">stats:</tspan><tspan fill="var(--muted)"> . . . . . . .  </tspan><tspan fill="var(--value)">51 repos · 15 stars · 162 commits · 11 followers</tspan></text>
-<text x="430" y="328" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">motto:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Learn, Build, Repeat</tspan></text>
+<text x="430" y="64" fill="var(--heading)" font-weight="700" xml:space="preserve">luis@deleon:~</text>
+<text x="430" y="132" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">name:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . . . </tspan><tspan fill="var(--value)">Luis Eduardo De León</tspan></text>
+<text x="430" y="201" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">role:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . </tspan><tspan fill="var(--value)">Software Developer · Head of Builders @Open2</tspan></text>
+<text x="430" y="269" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">focus:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Applied AI &amp; AI security</tspan></text>
+<text x="430" y="338" xml:space="preserve"><tspan fill="var(--muted)">. </tspan><tspan fill="var(--key)">motto:</tspan><tspan fill="var(--muted)"> . . . . . . . . . . . . . . . . . . . . .  </tspan><tspan fill="var(--value)">Learn, Build, Repeat</tspan></text>
 </svg>

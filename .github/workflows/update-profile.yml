@@ -22,14 +22,16 @@ jobs:
           python-version: "3.12"
       - name: Install the portrait decoder
         run: pip install pillow
-      - name: Rebuild the card
+      - name: Rebuild the card and the contribution graph
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_profile.py
-      - name: Commit the card when it changes
+        run: |
+          python3 scripts/update_profile.py
+          python3 scripts/render_contributions.py
+      - name: Commit when the profile art changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/dark_mode.svg assets/light_mode.svg assets/art.txt
+          git add README.md assets/dark_mode.svg assets/light_mode.svg assets/art.txt assets/contributions-dark.svg assets/contributions-light.svg
           git diff --staged --quiet || git commit -m "Refresh the profile card"
           git push

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuild the profile card from the live avatar and public GitHub counts.
+"""Rebuild the profile card from the live GitHub avatar.
 
 The card is one self-contained SVG: an ASCII portrait on the left and a
-short terminal on the right. A scheduled Action commits both color modes.
+short terminal on the right. A scheduled Action commits both color modes
+when the portrait changes.
 """
 
 from __future__ import annotations
@@ -10,7 +11,6 @@ from __future__ import annotations
 import datetime as dt
 import html
 import io
-import json
 import os
 import re
 import subprocess
@@ -53,9 +53,7 @@ THEMES = {
 ROWS = (
     ("name", "Luis Eduardo De León"),
     ("role", "Software Developer · Head of Builders @Open2"),
-    ("studies", "Sistemas @ USAC"),
     ("focus", "Applied AI & AI security"),
-    ("projects", "AstroTracker · Sextant"),
     ("motto", "Learn, Build, Repeat"),
 )
 
@@ -88,49 +86,6 @@ def request(url: str, token: str, data: bytes | None = None, accept: str | None 
     req = urllib.request.Request(url, data=data, headers=headers)
     with urllib.request.urlopen(req, timeout=40) as response:
         return response.read()
-
-
-def fetch_stats(token: str) -> dict[str, int]:
-    user = json.loads(
-        request(
-            f"https://api.github.com/users/{USER}",
-            token,
-            accept="application/vnd.github+json",
-        )
-    )
-    stars = 0
-    page = 1
-    while page < 6:
-        batch = json.loads(
-            request(
-                f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}&type=owner",
-                token,
-                accept="application/vnd.github+json",
-            )
-        )
-        if not batch:
-            break
-        stars += sum(int(repo.get("stargazers_count") or 0) for repo in batch)
-        if len(batch) < 100:
-            break
-        page += 1
-
-    query = """
-    query($login: String!) {
-      user(login: $login) {
-        contributionsCollection { totalCommitContributions }
-      }
-    }
-    """
-    payload = json.dumps({"query": query, "variables": {"login": USER}}).encode()
-    graph = json.loads(request("https://api.github.com/graphql", token, data=payload))
-    commits = graph["data"]["user"]["contributionsCollection"]["totalCommitContributions"]
-    return {
-        "repos": int(user["public_repos"]),
-        "stars": stars,
-        "commits": int(commits),
-        "followers": int(user["followers"]),
-    }
 
 
 def portrait_lines(image: Image.Image) -> list[str]:
@@ -206,21 +161,17 @@ def portrait_markup(lines: list[str], line_height: float) -> str:
     )
 
 
-def render(lines: list[str], stats: dict[str, int], theme_name: str) -> str:
+def render(lines: list[str], theme_name: str) -> str:
     theme = THEMES[theme_name]
     line_height = 15.5
-    height = max(420, int(36 + len(lines) * line_height + 28))
+    portrait_top = 36
+    height = int(portrait_top + len(lines) * line_height + 32)
     width = 1180
-    stats_value = (
-        f'{stats["repos"]} repos · {stats["stars"]} stars · '
-        f'{stats["commits"]} commits · {stats["followers"]} followers'
-    )
-    rows = list(ROWS)
-    # Keep stats just above the motto, still inside the eight-line budget.
-    rows.insert(-1, ("stats", stats_value))
-
-    text_top = 124
-    step = 34
+    # Spread the prompt and the four lines across the same height as the portrait.
+    prompt_y = portrait_top + 28
+    last_y = portrait_top + (len(lines) - 1) * line_height - 24
+    step = (last_y - prompt_y) / len(ROWS)
+    text_top = prompt_y + step
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         "<title id=\"title\">Luis De León</title>",
@@ -232,30 +183,69 @@ def render(lines: list[str], stats: dict[str, int], theme_name: str) -> str:
         "</style>",
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="var(--background)" stroke="var(--border)"/>',
         f'<text class="portrait" xml:space="preserve">{portrait_markup(lines, line_height)}</text>',
-        f'<text x="{PANEL_X}" y="86" fill="var(--heading)" font-weight="700" xml:space="preserve">'
+        f'<text x="{PANEL_X}" y="{prompt_y:.0f}" fill="var(--heading)" font-weight="700" xml:space="preserve">'
         f'luis@deleon:~</text>',
     ]
-    for index, (key, value) in enumerate(rows):
-        parts.append(row(key, value, text_top + index * step))
+    for index, (key, value) in enumerate(ROWS):
+        parts.append(row(key, value, round(text_top + index * step)))
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
 
-def readme(version: int) -> str:
-    image = f"assets/dark_mode.svg?v={version}"
-    light = f"assets/light_mode.svg?v={version}"
+def picture(dark: str, light: str, alt: str, width: str) -> str:
     return (
         "<picture>\n"
-        f'  <source media="(prefers-color-scheme: dark)" srcset="{image}">\n'
+        f'  <source media="(prefers-color-scheme: dark)" srcset="{dark}">\n'
         f'  <source media="(prefers-color-scheme: light)" srcset="{light}">\n'
-        f'  <img alt="Luis De León" src="{image}">\n'
-        "</picture>\n"
-        "\n"
-        '<p align="center">\n'
-        '  <a href="https://ldeleon.com">ldeleon.com</a> ·\n'
-        '  <a href="https://www.linkedin.com/in/ldeleonb">LinkedIn</a> ·\n'
-        '  <a href="https://x.com/luisdeleondev">X</a>\n'
-        "</p>\n"
+        f'  <img alt="{alt}" src="{dark}" width="{width}">\n'
+        "</picture>"
+    )
+
+
+def readme(version: int) -> str:
+    card = picture(
+        f"assets/dark_mode.svg?v={version}",
+        f"assets/light_mode.svg?v={version}",
+        "Luis De León",
+        "100%",
+    )
+    stack = picture(
+        "assets/stack-dark.svg",
+        "assets/stack-light.svg",
+        "TypeScript, JavaScript, Python, Java, React, Vite, Node.js, Express, MongoDB, Three.js, Tailwind",
+        "488",
+    )
+    graph = picture(
+        f"assets/contributions-dark.svg?v={version}",
+        f"assets/contributions-light.svg?v={version}",
+        "Contributions in the last year",
+        "100%",
+    )
+    links = (
+        ("https://ldeleon.com", "site", "ldeleon.com"),
+        ("https://www.linkedin.com/in/ldeleonb", "linkedin", "LinkedIn"),
+        ("https://x.com/luisdeleondev", "x", "X"),
+        ("https://instagram.com/luisdeleondev", "instagram", "Instagram"),
+        ("https://devpost.com/LuisDeLeon24", "devpost", "Devpost"),
+    )
+    social = []
+    for href, name, label in links:
+        icon = picture(
+            f"assets/social/{name}-dark.svg",
+            f"assets/social/{name}-light.svg",
+            label,
+            "36",
+        )
+        social.append(f'  <a href="{href}">{icon}</a>')
+    return (
+        card
+        + "\n\n<p align=\"center\">\n"
+        + stack
+        + "\n</p>\n\n<p align=\"center\">\n"
+        + graph
+        + "\n</p>\n\n<p align=\"center\">\n"
+        + "\n  &nbsp;&nbsp;\n  ".join(social)
+        + "\n</p>\n"
     )
 
 
@@ -270,15 +260,15 @@ def main() -> None:
     token = auth_token()
     ASSETS.mkdir(parents=True, exist_ok=True)
     lines = load_portrait(token)
-    stats = fetch_stats(token)
     changed = False
     for theme_name in THEMES:
-        changed |= write_if_changed(ASSETS / f"{theme_name}_mode.svg", render(lines, stats, theme_name))
+        changed |= write_if_changed(ASSETS / f"{theme_name}_mode.svg", render(lines, theme_name))
     readme_path = ROOT / "README.md"
-    if changed or not readme_path.exists():
+    current = readme_path.read_text(encoding="utf-8") if readme_path.exists() else ""
+    if changed or 'alt="ldeleon.com" src="assets/social/site-dark.svg" width="36"' not in current:
         version = int(dt.datetime.now(dt.timezone.utc).timestamp())
         write_if_changed(readme_path, readme(version))
-    print(json.dumps(stats))
+    print(f"portrait {len(lines)} lines")
 
 
 if __name__ == "__main__":
