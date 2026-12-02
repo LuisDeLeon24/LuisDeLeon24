@@ -6,7 +6,7 @@ I study CS at USAC in Guatemala. I like figuring out how things work and buildin
 
 - I'm interested in applied AI and the security of tools built with it.
 - I'm Head of Builders at Open2 and an IEEE student member.
-- OpenAI Codex Ambassador.
+- I'm OpenAI Codex Ambassador.
 
 ## Projects
 
