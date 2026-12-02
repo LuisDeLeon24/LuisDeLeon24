@@ -26,12 +26,15 @@ I'm looking for an interesting project to work on with others. If you're buildin
 - **Web** · React, Vite, Three.js, Tailwind CSS
 - **Backend and data** · Node.js, Express, MongoDB
 
-## Elsewhere
+---
 
-[Website](https://ldeleon.com) · [LinkedIn](https://www.linkedin.com/in/ldeleonb) · [X](https://x.com/luisdeleondev)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/firma-blanca.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/firma-burdeos.png">
-  <img src="assets/firma-burdeos.png" width="264" alt="Luis De León brand signature with a lion and the motto Learn, Build, Repeat">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/firma-blanca.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/firma-burdeos.png">
+    <img src="assets/firma-burdeos.png" width="220" align="middle" alt="Luis De León brand signature with a lion and the motto Learn, Build, Repeat">
+  </picture>&emsp;
+  <a href="https://ldeleon.com"><img src="assets/icons/globe2.svg" width="20" height="20" align="middle" alt="Website"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ldeleonb"><img src="assets/icons/linkedin.svg" width="20" height="20" align="middle" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://x.com/luisdeleondev"><img src="assets/icons/twitter-x.svg" width="20" height="20" align="middle" alt="X"></a>
+</p>
