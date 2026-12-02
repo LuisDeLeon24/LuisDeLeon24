@@ -33,4 +33,8 @@ I'm looking for an interesting project to work on with others. If you're buildin
 
 [Website](https://ldeleon.com) · [LinkedIn](https://www.linkedin.com/in/ldeleonb) · [Devpost](https://devpost.com/LuisDeLeon24) · [X](https://x.com/luisdeleondev)
 
-<img src="assets/firma.png" width="264" alt="Luis De León brand signature with a lion and the motto Learn, Build, Repeat">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/firma-blanca.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/firma-burdeos.png">
+  <img src="assets/firma-burdeos.png" width="264" alt="Luis De León brand signature with a lion and the motto Learn, Build, Repeat">
+</picture>
