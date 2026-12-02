@@ -8,7 +8,7 @@ I study CS at USAC in Guatemala. I like figuring out how things work and buildin
 - I'm Head of Builders at Open2 and an IEEE student member.
 - OpenAI Codex Ambassador.
 
-## Looking for a project
+## Projects
 
 I'm looking for an interesting project to work on with others. If you're building something and could use a hand, I'd like to hear about it.
 
