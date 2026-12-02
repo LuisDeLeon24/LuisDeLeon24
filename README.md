@@ -1,6 +1,6 @@
 # Luis De León
 
-I study Systems Engineering at USAC in Guatemala. I like figuring out how things work and building something with what I learn.
+I study CS at USAC in Guatemala. I like figuring out how things work and building something with what I learn.
 
 ## Now
 
@@ -13,7 +13,7 @@ I'm looking for an interesting project to work on with others. If you're buildin
 
 ## How I work
 
-| Learn, Build, Repeat | In practice |
+| Philosophy | In practice |
 | --- | --- |
 | **Learn** | Start with a question I can test. |
 | **Build** | Make a small prototype someone else can try. |
