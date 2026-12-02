@@ -23,7 +23,7 @@ I'm looking for an interesting project to work on with others. If you're buildin
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.png">
-  <img src="assets/languages-light.png" width="452" alt="Languages by file size across 50 public, non-fork repositories. C 47.9%, JavaScript 26.5%, TypeScript 11.3%, Java 7.9%, CSS 3.4%, Other 3.1%.">
+  <img src="assets/languages-light.png" width="452" alt="Languages by file size across 50 public, non-fork repositories. C 47.9%, JavaScript 26.4%, TypeScript 11.3%, Java 7.9%, CSS 3.4%, Other 3.2%.">
 </picture>
 
 - **Web** · React, Vite, Three.js, Tailwind CSS
